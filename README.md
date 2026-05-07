@@ -146,6 +146,7 @@ The docs are organized into three buckets — **Why** (start here), **Try** (do 
 - **[How It Works](https://armelhbobdad.github.io/bmad-module-skill-forge/how-it-works/)** — Plain-English walkthrough of one skill being built, end to end
 - **[Examples](https://armelhbobdad.github.io/bmad-module-skill-forge/examples/)** — Real-world scenarios with full command transcripts
 - **[Workflows](https://armelhbobdad.github.io/bmad-module-skill-forge/workflows/)** — All 14 workflows with commands and connection diagrams
+- **[Work Plan & Deepening Guide](https://armelhbobdad.github.io/bmad-module-skill-forge/work-plan/)** — Execution roadmap for tooling, docs, examples, governance, adoption, and extensibility
 
 **Reference**
 
