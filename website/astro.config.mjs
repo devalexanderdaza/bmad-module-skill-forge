@@ -114,6 +114,7 @@ export default defineConfig({
             { label: 'How It Works', slug: 'how-it-works' },
             { label: 'Examples', slug: 'examples' },
             { label: 'Workflows', slug: 'workflows' },
+            { label: 'Work Plan & Deepening Guide', slug: 'work-plan' },
           ],
         },
         {

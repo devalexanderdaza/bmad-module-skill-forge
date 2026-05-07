@@ -65,3 +65,4 @@ Then generate your first skill:
 ```
 
 See [Getting Started](./getting-started/) for platform support, tier selection, and troubleshooting.
+For broader rollout and governance, see the [Work Plan & Deepening Guide](./work-plan/).
